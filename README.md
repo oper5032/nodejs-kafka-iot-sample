@@ -21,3 +21,13 @@ Alert Consumer
 - Apache Kafka
 - Docker
 - Kafka UI
+
+# 테스트 방법
+
+```md
+## Test
+
+```bash
+curl -X POST http://localhost:3002/send \
+-H "Content-Type: application/json" \
+-d "{\"deviceId\":\"DVC-001\",\"gasPercent\":82.5}"
